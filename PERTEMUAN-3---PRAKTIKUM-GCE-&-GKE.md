@@ -1,3 +1,5 @@
+Nama: Rayner Arlyn Chanarly
+NIM : 52019027
 ![Shell3](https://user-images.githubusercontent.com/102565930/162658080-519d6108-271e-4d56-b19c-715c55777d5b.png)
 VM List
 ![Shell4](https://user-images.githubusercontent.com/102565930/162658084-56bc09c2-4512-4755-9199-b33bff22dff2.png)
