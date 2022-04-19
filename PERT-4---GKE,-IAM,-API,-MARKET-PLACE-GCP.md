@@ -2,10 +2,9 @@ Nama: Rayner Arlyn Chanarly
 NIM: 52019027
 
 Server Singapura
-![4 4](https://user-images.githubusercontent.com/102565930/163724217-a767ecf7-c8ae-47fc-b26f-792d84a9e660.PNG)
-![4 5](https://user-images.githubusercontent.com/102565930/163724222-9d247f57-1f32-4b0d-ad89-72597be58263.PNG)
-![4 6](https://user-images.githubusercontent.com/102565930/163724223-1958f4df-42b0-411d-924e-4f5f2999cebe.png)
-
+![4 4](https://user-images.githubusercontent.com/102565930/163910876-20113cef-2ab1-417d-8cd4-18f3a1a55116.png)
+![4 5](https://user-images.githubusercontent.com/102565930/163910880-fb490046-0304-4343-94aa-a5ca730b387a.png)
+![4 6](https://user-images.githubusercontent.com/102565930/163910887-80b1f2ce-8863-49f4-9b48-9a75f85483dd.png)
 
 Server Eropa
 ![4 1](https://user-images.githubusercontent.com/102565930/163909718-98e47f7c-69ee-4d9f-9585-7e7f7661aed3.png)
