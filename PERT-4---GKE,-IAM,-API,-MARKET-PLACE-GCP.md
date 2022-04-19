@@ -8,7 +8,6 @@ Server Singapura
 
 
 Server Eropa
-![4 1](https://user-images.githubusercontent.com/102565930/163722427-ef9a841c-a3a7-4dce-b9ea-701ef70842c7.png)
-![4 2](https://user-images.githubusercontent.com/102565930/163722429-08100b2b-230a-42a3-8b6c-d01e1defabf4.png)
-![4 3](https://user-images.githubusercontent.com/102565930/163722432-d776b825-0b10-45da-b917-8699cbcbd60a.png)
-
+![4 1](https://user-images.githubusercontent.com/102565930/163909718-98e47f7c-69ee-4d9f-9585-7e7f7661aed3.png)
+![4 2](https://user-images.githubusercontent.com/102565930/163909719-d7a1b71f-64f6-4b51-9177-e8dc1e792552.png)
+![4 3](https://user-images.githubusercontent.com/102565930/163909725-11b80171-8524-443b-96a9-7884876bf541.png)
