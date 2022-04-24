@@ -1,6 +1,6 @@
-# Praktikum:
+### Praktikum:
 
 
 
 
-# Hadiah Praktikum:
+### Hadiah Praktikum:
