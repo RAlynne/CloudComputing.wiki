@@ -12,4 +12,10 @@
 ![4 11](https://user-images.githubusercontent.com/102565930/165026734-cccae670-d419-40ad-b44d-f2254f9cbb90.png)
 
 ### Hadiah Praktikum:
+![4 1](https://user-images.githubusercontent.com/102565930/165030872-29070fe2-576a-4e4b-b554-04293e051a7b.png)
+![4 2](https://user-images.githubusercontent.com/102565930/165030875-d846f126-fd0c-41a3-b395-a197b96ca740.png)
+![4 3](https://user-images.githubusercontent.com/102565930/165030879-318e2990-1556-401d-8e77-b83fe8d8a916.png)
+![4 4](https://user-images.githubusercontent.com/102565930/165030882-34bc9c8d-42c0-4d59-a856-a0857aa8d4db.png)
+![4 5](https://user-images.githubusercontent.com/102565930/165030886-53483ef1-52e6-40f7-9f9e-173516a82a76.png)
+![4 6](https://user-images.githubusercontent.com/102565930/165030894-159ef65b-affb-45fb-a930-11631d3ded6b.png)
 
