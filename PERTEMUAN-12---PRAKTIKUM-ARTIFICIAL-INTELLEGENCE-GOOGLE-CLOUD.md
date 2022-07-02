@@ -8,3 +8,5 @@
 # HADIAH
 ![Screenshot 2022-07-02 182141](https://user-images.githubusercontent.com/102565930/176996753-94950d12-69d0-4ec6-8b48-17a7ef3252b6.png)
 ![Screenshot 2022-07-02 182328](https://user-images.githubusercontent.com/102565930/176996748-3318fd0a-f1e2-4d99-bd47-57a07bc5decb.png)
+![Screenshot 2022-07-02 193806](https://user-images.githubusercontent.com/102565930/176997185-c938e8ba-fe23-41e2-a105-f943f1464592.png)
+![Screenshot 2022-07-02 193824](https://user-images.githubusercontent.com/102565930/176997187-8727e1de-de6d-4303-bdb7-2d6cf6dc0173.png)
